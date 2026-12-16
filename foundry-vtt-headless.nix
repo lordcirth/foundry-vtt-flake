@@ -4,9 +4,10 @@
 , alsa-lib, at-spi2-core, cups, nss, ... }:
 
 let
+  # Manually downloaded Nodejs package
   zipfile = requireFile {
     name = "FoundryVTT-14.363.zip";
-    sha256 = "3289922c9a1b80d95280e139af48d6576b2524beb6c68d8e47267b3804e32f06";
+    sha256 = "1ry1g7rhrd45i07yycygh3dpyqvz678m61p23pdzj2n07lyshfh2";
     url = "";
   };
 
