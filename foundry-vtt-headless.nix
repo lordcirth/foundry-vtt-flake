@@ -6,14 +6,14 @@
 let
   # Manually downloaded Nodejs package
   zipfile = requireFile {
-    name = "FoundryVTT-14.363.zip";
+    name = "FoundryVTT-14.371.zip";
     sha256 = "1ry1g7rhrd45i07yycygh3dpyqvz678m61p23pdzj2n07lyshfh2";
     url = "";
   };
 
 in stdenv.mkDerivation rec {
   pname = "foundry-vtt";
-  version = "14.363";
+  version = "14.371";
   src = zipfile;
 
   autoPatchelfIgnoreMissingDeps = true;
